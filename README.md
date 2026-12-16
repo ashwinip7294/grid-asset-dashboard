@@ -1,4 +1,4 @@
-# Grid & BESS Asset Dashboard
+[Dashboard]
 
 An interactive, auto-refreshing dashboard for tracking grid and Battery Energy Storage System (BESS) assets.
 Built with plain HTML, CSS and JavaScript, with Chart.js for the charts.
