@@ -1,0 +1,14 @@
+[
+  { "AssetID": "GRD-001", "AssetName": "Northfield Substation", "Type": "Grid", "Location": "Pune", "Status": "Active", "CapacityMW": 120, "HealthPercent": 94, "NextMaintenance": "2027-02-15" },
+  { "AssetID": "GRD-002", "AssetName": "Ridgeway Transformer Bank", "Type": "Grid", "Location": "Nashik", "Status": "Active", "CapacityMW": 80, "HealthPercent": 88, "NextMaintenance": "2027-01-20" },
+  { "AssetID": "GRD-003", "AssetName": "Lakeside Feeder Line", "Type": "Grid", "Location": "Mumbai", "Status": "Maintenance", "CapacityMW": 45, "HealthPercent": 61, "NextMaintenance": "2026-12-28" },
+  { "AssetID": "GRD-004", "AssetName": "Hilltop Switchyard", "Type": "Grid", "Location": "Satara", "Status": "Fault", "CapacityMW": 60, "HealthPercent": 32, "NextMaintenance": "2026-12-22" },
+  { "AssetID": "GRD-005", "AssetName": "Riverbend Substation", "Type": "Grid", "Location": "Kolhapur", "Status": "Active", "CapacityMW": 150, "HealthPercent": 91, "NextMaintenance": "2027-03-10" },
+  { "AssetID": "GRD-006", "AssetName": "Eastgate Capacitor Station", "Type": "Grid", "Location": "Thane", "Status": "Active", "CapacityMW": 35, "HealthPercent": 79, "NextMaintenance": "2027-01-08" },
+  { "AssetID": "BESS-001", "AssetName": "Sunvale Battery Storage", "Type": "BESS", "Location": "Solapur", "Status": "Active", "CapacityMW": 50, "HealthPercent": 96, "NextMaintenance": "2027-04-05" },
+  { "AssetID": "BESS-002", "AssetName": "Windmere Battery Park", "Type": "BESS", "Location": "Ahmednagar", "Status": "Active", "CapacityMW": 75, "HealthPercent": 90, "NextMaintenance": "2027-02-27" },
+  { "AssetID": "BESS-003", "AssetName": "Harbor Grid Battery", "Type": "BESS", "Location": "Raigad", "Status": "Maintenance", "CapacityMW": 40, "HealthPercent": 66, "NextMaintenance": "2026-12-30" },
+  { "AssetID": "BESS-004", "AssetName": "Greenfield Storage Hub", "Type": "BESS", "Location": "Nagpur", "Status": "Active", "CapacityMW": 100, "HealthPercent": 85, "NextMaintenance": "2027-03-22" },
+  { "AssetID": "BESS-005", "AssetName": "Summit Battery Array", "Type": "BESS", "Location": "Aurangabad", "Status": "Fault", "CapacityMW": 55, "HealthPercent": 41, "NextMaintenance": "2026-12-19" },
+  { "AssetID": "BESS-006", "AssetName": "Meadow Peak Storage", "Type": "BESS", "Location": "Pune", "Status": "Active", "CapacityMW": 65, "HealthPercent": 93, "NextMaintenance": "2027-05-12" }
+]
